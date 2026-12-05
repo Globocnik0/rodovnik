@@ -5,3 +5,5 @@ work/
 logs/
 __pycache__/
 *.pyc
+*.ged
+claude-code-prompt-rodovnik.md
