@@ -1,6 +1,6 @@
 # Handoff (status as of 2026-12-23)
 
-The full spec lives outside this repo (private prompt file). Summary of where things stand:
+The full spec is in `SPEC.md`. Summary of where things stand:
 
 ## Done
 - Milestone 1: `worker/matricula.py` (metadata only) and `worker/rodoslovje.py` work.
